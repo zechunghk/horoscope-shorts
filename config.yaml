@@ -1,0 +1,57 @@
+# VTuber 喺 16:9 畫面嘅位置（用嚟決定 crop 邊度）
+# 選項: left | center | right | custom
+vtuber_position: center
+
+# custom 時用 pixel offset（由左邊計）
+crop_x_offset: 656
+
+# Shorts 設定
+shorts:
+  max_duration_sec: 60      # YouTube Shorts 上限 60 秒
+  min_duration_sec: 15      # 太短唔好用
+  target_duration_sec: 45   # 理想長度
+
+# 輸出
+output:
+  width: 1080
+  height: 1920
+  fps: 30
+  video_codec: libx264
+  audio_codec: aac
+  crf: 23
+
+# 字幕
+subtitles:
+  burn_in: true
+  font_size: 22
+  margin_bottom: 120
+
+# 星座關鍵字（中英皆可，按你 SRT 實際用字調整）
+signs:
+  - id: general
+    names: ["總運", "整體運程", "general", "overview", "開場", "引言"]
+    is_general: true
+  - id: aries
+    names: ["白羊座", "牡羊座", "aries"]
+  - id: taurus
+    names: ["金牛座", "taurus"]
+  - id: gemini
+    names: ["雙子座", "双子座", "gemini"]
+  - id: cancer
+    names: ["巨蟹座", "cancer"]
+  - id: leo
+    names: ["獅子座", "狮子座", "leo"]
+  - id: virgo
+    names: ["處女座", "处女座", "virgo"]
+  - id: libra
+    names: ["天秤座", "libra"]
+  - id: scorpio
+    names: ["天蠍座", "天蝎座", "scorpio"]
+  - id: sagittarius
+    names: ["射手座", "sagittarius"]
+  - id: capricorn
+    names: ["摩羯座", "capricorn"]
+  - id: aquarius
+    names: ["水瓶座", "aquarius"]
+  - id: pisces
+    names: ["雙魚座", "双鱼座", "pisces"]
